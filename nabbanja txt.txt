@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUTEESA I ROYAL UNIVERSITY - Courses</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #003366; /* Dark Blue */
+            color: #FFFFFF; /* Cream White */
+            padding: 10px;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+        }
+        .sidebar {
+            position: fixed;
+            left: 0;
+            top: 50px;
+            width: 200px;
+            background-color: #f4f4f4;
+            padding: 15px;
+            height: 100%;
+        }
+        .main {
+            margin-left: 220px;
+            padding: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        footer {
+            background-color: #003366; /* Dark Blue */
+            color: #FFFFFF; /* Cream White */
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>MUTEESA I ROYAL UNIVERSITY</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Content</a>
+    </nav>
+</header>
+
+<div class="sidebar">
+    <h3>Dashboard</h3>
+    <ul>
+        <li>Electrical Engineering</li>
+        <li>Information Technology</li>
+        <li>Mechanical Engineering</li>
+        <li>Civil Engineering</li>
+        <li>Welding and Metal Fabrication</li>
+    </ul>
+    <h3>Settings</h3>
+    <ul>
+        <li>Change Course</li>
+        <li>Lecture Time</li>
+        <li>Lecture Alerts</li>
+        <li>Profile</li>
+    </ul>
+    <h3>History</h3>
+    <p>Founded in 2007 under the Kabaka of Buganda, the first Chancellor. First graduation in 2009.</p>
+</div>
+
+<div class="main">
+    <h2>Courses Offered</h2>
+    <table>
+        <tr>
+            <th>No.</th>
+            <th>Course Name</th>
+            <th>Duration</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Electrical Engineering</td>
+            <td>4 Years</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Information Technology</td>
+            <td>3 Years</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Mechanical Engineering</td>
+            <td>4 Years</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Civil Engineering</td>
+            <td>4 Years</td>
+        </tr>
+    </table>
+</div>
+
+<footer>
+    &copy; NABBANJA JUSTINE 25/U/BEICT/0080/M/DAY 2023
+</footer>
+
+</body>
+</html>
